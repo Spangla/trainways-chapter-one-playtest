@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1798534831|29988017|shell-29445d719f76';
+const CACHE_VERSION = '1798654607|11146431|shell-d917fbb0736d';
 /** @type {string} */
 const CACHE_PREFIX = "Trainways-Chapter-Two-sw-cache-";
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
@@ -14,10 +14,10 @@ const OFFLINE_URL = 'index.offline.html';
 const ENSURE_CROSSORIGIN_ISOLATION_HEADERS = false;
 // Files that will be cached on load.
 /** @type {string[]} */
-const CACHED_FILES = ["index.html","runtime-d8d50caada1810aaaea7.js","index.offline.html","index.icon.png","index.apple-touch-icon.png","runtime-d8d50caada1810aaaea7.audio.worklet.js","runtime-d8d50caada1810aaaea7.audio.position.worklet.js"];
+const CACHED_FILES = ["index.html","runtime-56ff2b016b0db799fa43.js","index.offline.html","index.icon.png","index.apple-touch-icon.png","runtime-56ff2b016b0db799fa43.audio.worklet.js","runtime-56ff2b016b0db799fa43.audio.position.worklet.js"];
 // Files that we might not want the user to preload, and will only be cached on first load.
 /** @type {string[]} */
-const CACHEABLE_FILES = ["runtime-d8d50caada1810aaaea7.wasm","railway-68cd3e4f1bb2a2658acf.pck"];
+const CACHEABLE_FILES = ["runtime-56ff2b016b0db799fa43.wasm","railway-cbc2f04a2dd09c474c09.pck"];
 const FULL_CACHE = CACHED_FILES.concat(CACHEABLE_FILES);
 
 self.addEventListener('install', (event) => {

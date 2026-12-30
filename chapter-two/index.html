@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 	<head>
-<script>window.TRAINWAYS_DIAGNOSTICS_CONFIG={"chapter": "chapter-two", "build": "35.73", "gameKey": "trainways.diagnostics.v1.chapter_two_v35"};
+<script>window.TRAINWAYS_DIAGNOSTICS_CONFIG={"chapter": "chapter-two", "build": "35.78", "gameKey": "trainways.diagnostics.v1.chapter_two_v35"};
 /* Local-only diagnostics. Loaded before the engine so startup failures survive. */
 (() => {
   'use strict';
@@ -202,12 +202,20 @@ body {
 	text-align: center;
 	z-index: 1;
 }
-		#status {visibility:visible;background:#fffbed;color:#294956;font-family:system-ui;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;box-sizing:border-box} #launch-panel {max-width:580px} #launch-panel h1 {font-size:36px;margin:0} #launch-panel h2 {font-size:20px;font-weight:500} #play-test {background:#b9d8df;color:#294956;border:1px solid #6a8994;border-radius:12px;padding:18px 35px;font:600 20px system-ui;cursor:pointer} #status-notice {color:#294956;background:transparent} #status-progress {width:min(80vw,440px);margin:20px} </style>
+		#status {visibility:visible;background:#fffbed;color:#294956;font-family:system-ui;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;box-sizing:border-box} #continue-test {margin:6px} #launch-panel {max-width:580px} #launch-panel h1 {font-size:36px;margin:0} #launch-panel h2 {font-size:20px;font-weight:500} #play-test, #continue-test {background:#b9d8df;color:#294956;border:1px solid #6a8994;border-radius:12px;padding:18px 35px;font:600 20px system-ui;cursor:pointer} #status-notice {color:#294956;background:transparent} #status-progress {width:min(80vw,440px);margin:20px} </style>
 		<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
 <link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
 <link rel="manifest" href="index.manifest.json">
 
-	<style id="trainways-safe-area-style">
+	<style id="chapter-actions">@media (max-height: 480px) {
+  #game-surface #status { padding: 8px 12px; }
+  #launch-panel h1 { font-size: 26px; }
+  #launch-panel h2 { font-size: 18px; margin-block: 4px; }
+  #launch-panel p { margin-block: 7px; }
+  #play-test, #continue-test { font-size: 18px; padding: 12px 16px; min-height: 48px; margin: 4px; }
+}
+</style>
+<style id="trainways-safe-area-style">
 /* The browser shell owns available display space; Godot owns game layout. */
 :root {
   --trainways-safe-top: env(safe-area-inset-top, 0px);
@@ -252,7 +260,7 @@ html, body { width: 100%; height: 100%; overflow: hidden; overscroll-behavior: n
 		</noscript>
 
 		<div id="status">
-<div id="launch-panel"><h1>Trainways</h1><h2>Chapter Two · iPhone browser test</h2><p>Turn your phone sideways. Use Wi-Fi: the first download is about 59 MB.</p><p>Tap Play, then build stations, connect the railway and choose your trains.</p><p id="save-note">35.73 starts a fresh Chapter Two railway once. Use Menu &gt; Save railway to keep new progress on this device.</p><p id="home-screen-tip">On iPhone: Share → Add to Home Screen, enable Open as Web App if shown, then launch the Trainways icon for more room to play.</p><button id="play-test">Play Chapter Two</button></div>
+<div id="launch-panel"><h1>Trainways</h1><h2>Chapter Two · iPhone browser test</h2><p>Turn your phone sideways. Use Wi-Fi: the first download is about 69 MB.</p><p>Tap Play, then build stations, connect the railway and choose your trains.</p><p id="save-note">The new town map starts with a fresh railway. Your old map save is kept separately. Use Menu &gt; Save railway and wait for confirmation.</p><p id="home-screen-tip">On iPhone: Share → Add to Home Screen, enable Open as Web App if shown, then launch the Trainways icon for more room to play.</p><button id="play-test">Play Chapter Two</button></div>
 			
 			<progress id="status-progress"></progress>
 			<div id="status-notice"></div>
@@ -316,14 +324,14 @@ html, body { width: 100%; height: 100%; overflow: hidden; overscroll-behavior: n
 })();
 
 </script>
-<script src="runtime-d8d50caada1810aaaea7.js"></script>
+<script src="runtime-56ff2b016b0db799fa43.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":0,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"runtime-d8d50caada1810aaaea7","experimentalVK":false,"fileSizes":{"railway-68cd3e4f1bb2a2658acf.pck":81031472,"runtime-d8d50caada1810aaaea7.wasm":39513091},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4,"serviceWorker":"index.service.worker.js","mainPack":"railway-68cd3e4f1bb2a2658acf.pck"};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":0,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"runtime-56ff2b016b0db799fa43","experimentalVK":false,"fileSizes":{"railway-cbc2f04a2dd09c474c09.pck":80705580,"runtime-56ff2b016b0db799fa43.wasm":39542558},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4,"serviceWorker":"index.service.worker.js","mainPack":"railway-cbc2f04a2dd09c474c09.pck"};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
 document.getElementById('play-test').addEventListener('click', function () {
- document.getElementById('launch-panel').innerHTML='<h1>Loading Chapter Two</h1><p>First download: about 59 MB. Please keep this page open.</p>';
+ document.getElementById('launch-panel').innerHTML='<h1>Loading Chapter Two</h1><p>First download: about 69 MB. Please keep this page open.</p>';
 	const statusOverlay = document.getElementById('status');
 	const statusProgress = document.getElementById('status-progress');
 	const statusNotice = document.getElementById('status-notice');
@@ -425,6 +433,91 @@ document.getElementById('play-test').addEventListener('click', function () {
 	}
 }, {once:true});
 		</script>
-	</body>
+	<script id="chapter-storage">
+// The game owns save validation and reset policy. This bridge only offers
+// Continue and confirms completion of the browser's asynchronous file copy.
+(function (chapter) {
+    'use strict';
+    const play = document.getElementById('play-test');
+    function snapshot() {
+        return new Promise((resolve, reject) => {
+            const open = indexedDB.open('/userfs');
+            open.onupgradeneeded = () => open.transaction.abort(); // Godot owns the schema.
+            open.onerror = () => reject(open.error);
+            open.onblocked = () => reject(new Error('Browser storage is busy'));
+            open.onsuccess = () => {
+                const db = open.result;
+                try {
+                    const tx = db.transaction('FILE_DATA', 'readonly');
+                    const store = tx.objectStore('FILE_DATA');
+                    const primary = store.get(chapter.path);
+                    const backup = store.getKey(chapter.path + '.bak');
+                    const marker = store.get(chapter.path + '.reset.json');
+                    tx.onabort = () => reject(tx.error);
+                    tx.oncomplete = () => resolve({primary: primary.result,
+                        backup: backup.result, marker: marker.result});
+                } catch (error) {
+                    reject(error);
+                } finally {
+                    db.close();
+                }
+            };
+        });
+    }
+
+    function decode(file) {
+        if (!file || !file.contents) return null;
+        try { return JSON.parse(new TextDecoder().decode(file.contents)); }
+        catch { return null; }
+    }
+
+    function current(data) {
+        const reset = decode(data.marker);
+        return chapter.revision === 0 || (reset && reset.chapter_id === chapter.id &&
+            Number(reset.revision) >= chapter.revision);
+    }
+
+    const bridge = window.TrainwaysStorage = {
+        continueRequested: false,
+        confirm(hash) {
+            const ticket = {state: 'pending'};
+            const timer = setTimeout(() => { ticket.state = 'unconfirmed'; }, 10000);
+            async function check() {
+                try {
+                    const data = await snapshot();
+                    const save = decode(data.primary);
+                    if (ticket.state !== 'pending') return;
+                    if (current(data) && save && save.chapter_id === chapter.id && save.sha256 === hash) {
+                        clearTimeout(timer);
+                        ticket.state = 'saved';
+                        return;
+                    }
+                } catch {
+                    clearTimeout(timer);
+                    ticket.state = 'unconfirmed';
+                    return;
+                }
+                setTimeout(check, 150);
+            }
+            check();
+            return ticket;
+        }
+    };
+
+    snapshot().then(data => {
+        if (!play.isConnected || !current(data) || (!data.primary && !data.backup)) return;
+        const resume = document.createElement('button');
+        resume.id = 'continue-test';
+        resume.textContent = 'Continue saved railway';
+        resume.addEventListener('click', () => {
+            bridge.continueRequested = true;
+            play.click();
+        }, {once: true});
+        play.after(resume);
+    }).catch(() => {}); // A first visit has no Godot database.
+})({"id": "chapter_two_build_serve_v35", "revision": 5, "path": "/userfs/godot/app_userdata/Trainways V35 Towns and Timber/chapter_two_build_serve_v35_village_roads_v1.save.json"});
+
+</script>
+</body>
 </html>
 
